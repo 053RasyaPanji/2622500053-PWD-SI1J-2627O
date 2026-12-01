@@ -18,10 +18,11 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
     $dataKontak[] = $baris;
 }
 
-// P11: Pengujain sementara hasil pengambilan data
-/*echo "<pre>";
-var_dump($dataKontak);
-echo "</pre>"; */
+// P12: Mengambul dan memvalidasi data formulir
+$errors = [];
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    // Pemrosesan data formulir dlakukan didalam blok ini.
+}
 
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
