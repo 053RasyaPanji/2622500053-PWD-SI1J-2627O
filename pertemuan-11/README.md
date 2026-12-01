@@ -6,4 +6,4 @@
 - menjalankan kueri "mysql__query($koneksi, $sql)" pada P11
 - memeriksa kegagalan kueri SELECT
 - memeriksa hasil pengambilan data kontak
-- 
+- menambahkan ekspor basis data praktikum
