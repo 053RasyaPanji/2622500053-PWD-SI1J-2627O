@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 01, 2026 at 08:13 PM
+-- Generation Time: Dec 01, 2026 at 08:21 PM
 -- Server version: 8.0.30
 -- PHP Version: 8.1.10
 
@@ -44,11 +44,11 @@ CREATE TABLE `tbl_kontak_2622500053` (
 --
 
 INSERT INTO `tbl_kontak_2622500053` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
-(1, 'Rasya Panji', 'rasyapanji@gmail.com', 1, '2026-11-17', 'Saran', 'Ngegame', 'SI', 'Anjay keren masbro'),
-(2, 'Rasya P', 'Ras@gmail.com', 1, '2026-11-17', 'Saran', 'Ngegame', 'SI', 'Anjay keren masbro'),
-(3, 'Iyan', 'yansyah@gmail.com', 3, '2026-11-10', 'Kritik', 'Ngomenin orang', 'TI', 'Apaan nih gaada keren kerennya bro.'),
-(4, 'Fren', 'frendik@gmail.com', 5, '2026-11-17', 'Saran', 'Memuji', 'SI', 'Keren semester 1 bisa gini'),
-(5, 'Gindang', 'gindastir@gmail.com', 3, '2026-11-17', 'Saran', 'Tidur', 'BD', 'Lumayan lah buat pemula');
+(1, 'Rasya Panji', 'rasyapanji@gmail.com', 1, '2026-11-17', 'Saran', 'CSS', 'SI', 'Anjay keren masbro'),
+(2, 'Rasya P', 'raspen@gmail.com', 1, '2026-11-17', 'Saran', 'HTML', 'SI', 'Ganas\r\n'),
+(3, 'Iyan', 'yansyah@gmail.com', 3, '2026-11-10', 'Kritik', 'CSS', 'TI', 'Apaan nih gaada keren kerennya bro.'),
+(4, 'Fren', 'frendik@gmail.com', 5, '2026-11-17', 'Saran', 'CSS', 'SI', 'Keren semester 1 bisa gini'),
+(5, 'Gindang', 'gindastir@gmail.com', 3, '2026-11-17', 'Saran', 'HTML', 'TI', 'Lumayan lah buat pemula');
 
 --
 -- Indexes for dumped tables
