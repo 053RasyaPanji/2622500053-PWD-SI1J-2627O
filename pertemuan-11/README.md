@@ -1,4 +1,4 @@
-# pertemuan-10
+# pertemuan-11
 - Menambahkan file dari folder P10 ke P11
 - menguji koneksi dari php ke mysql (berhasil tanpa galat)
 - menguji penanganan kegagalan koneksi php-mysql
