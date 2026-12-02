@@ -148,6 +148,8 @@ if (mysqli_stmt_execute($stmt)) {
     unset($_SESSION["status_validasi"]);
 }
 
+mysqli_stmt_close($stmt);
+
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $nama = trim((string) ($_POST["nama"] ?? ""));
