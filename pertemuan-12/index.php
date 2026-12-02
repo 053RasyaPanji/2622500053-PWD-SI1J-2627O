@@ -87,6 +87,23 @@ if ($pesan === "" || strlen($pesan) > 300) {
     $errors[] = "Pesan harus diisi dan maksimal 300 karakter.";
 }
 
+// Mengambil data checkbox.
+$minatInput = $_POST["minat"] ?? [];
+$minatValid = [];
+if (is_array($minatInput)) {
+    foreach ($minatInput as $pilihan) {
+        if (is_string($pilihan) && in_array($pilihan, ["HTML", "CSS"], true)) {
+            $minatValid[] = $pilihan;
+        }
+    }
+}
+// Validasi topik yang diminati.
+if (count($minatValid) === 0) {
+    $errors[] = "Pilih minimal satu topik yang diminati.";
+}
+// Menggabungkan pilihan minat menjadi satu teks.
+$minat = implode(", ", $minatValid);
+
 
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
