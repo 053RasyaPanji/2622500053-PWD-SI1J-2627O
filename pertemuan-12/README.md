@@ -4,4 +4,5 @@
 - menambahkan codingan untuk mengambil dan menormalisasikan data formulir P12
 - menerapkan validasi sisi paladen pada formulir p12
 - mengolah dan memvalidasi pilihan chechbox p12
+- mengikat parameter kueri INSERT menggunakan MySQLi
 - 

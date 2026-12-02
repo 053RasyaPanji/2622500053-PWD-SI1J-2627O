@@ -104,6 +104,36 @@ if (count($minatValid) === 0) {
 // Menggabungkan pilihan minat menjadi satu teks.
 $minat = implode(", ", $minatValid);
 
+// Menyiapkan kueri INSERT.
+$sqlInsert = "INSERT INTO tbl_kontak_2622500053
+             (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
+$stmt = mysqli_prepare($koneksi, $sqlInsert);
+if ($stmt) {
+    // Pengikatan parameter dan eksekusi statement.
+} else {
+    $_SESSION["form_errors"] = [
+        "Kueri penyimpanan data gagal disiapkan."
+    ];
+    $_SESSION["old_input"] = $oldInput;
+    unset($_SESSION["status_validasi"]);
+}
+
+// Mengikat nilai ke parameter kueri.
+mysqli_stmt_bind_param(
+    $stmt,
+    "ssisssss",
+    $nama,
+    $email,
+    $semesterValid,
+    $tanggal,
+    $jenisPesan,
+    $minat,
+    $prodi,
+    $pesan
+);
+
 
 // P9: Memproses data formulir dan menyimpannya ke dalam session.
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
