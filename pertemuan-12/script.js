@@ -12,8 +12,6 @@ if (navToggle && navMenu) {
     });
 }
 // Validasi formulir Kontak.
-// Selector menggunakan atribut/class, bukan ID formulir tertentu,
-// sehingga formulir lain dapat ditambahkan dengan ID yang berbeda.
 const contactForms = document.querySelectorAll(
     'form[data-validation="contact"]',
 );
@@ -90,7 +88,6 @@ contactForms.forEach((contactForm) => {
             return;
         }
         // Mengirim formulir setelah seluruh validasi JavaScript berhasil.
-        // HTMLFormElement.submit() tidak memicu event submit kembali.
         contactForm.submit();
     });
     contactForm.addEventListener("reset", () => {

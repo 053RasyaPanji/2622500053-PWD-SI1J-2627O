@@ -5,4 +5,4 @@
 - menerapkan validasi sisi paladen pada formulir p12
 - mengolah dan memvalidasi pilihan chechbox p12
 - mengikat parameter kueri INSERT menggunakan MySQLi
-- 
+- berhasil menghubungkan MySQL dengan form pada index.php pertemuan 12
